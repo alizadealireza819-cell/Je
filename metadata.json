@@ -1,0 +1,6 @@
+{
+  "name": "Smart Calculator",
+  "description": "ماشین حساب مهندسی و پیشرفته فاری با قابلیت رسم نمودار، تبدیل ارز و واحد، کرونومتر و تایمر، حل معادلات و تبدیل عدد به حروف",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
